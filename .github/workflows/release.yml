@@ -21,7 +21,7 @@ jobs:
           gh release edit "v$V" --notes-file notes.md; gh release upload "v$V" apps/Fair-Line-Android.apk --clobber
   apps:
     needs: version
-    strategy: { fail-fast: false, matrix: { include: [{ os: windows-latest, name: Windows, file: Fair-Line-Windows.exe }, { os: macos-15-intel, name: Mac, file: Fair-Line-Mac.dmg }, { os: ubuntu-latest, name: Linux, file: Fair-Line-Linux.AppImage }] } }
+    strategy: { fail-fast: false, matrix: { include: [{ os: windows-latest, name: Windows, file: Fair-Line-Windows.exe }, { os: macos-15, name: Mac, file: Fair-Line-Mac.dmg }, { os: ubuntu-latest, name: Linux, file: Fair-Line-Linux.AppImage }] } }
     runs-on: ${{ matrix.os }}
     name: ${{ matrix.name }}
     steps:
@@ -44,8 +44,7 @@ jobs:
           if (-not $exe) { throw 'The installer did not install the game.' }
           $out = "$env:RUNNER_TEMP/check.txt"; Start-Process $exe.FullName -ArgumentList "--check=$out", '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist' -Wait
           $t = Get-Content $out; Write-Host $t; if (-not $t.StartsWith('ok')) { throw 'The game did not reach the tee.' }
-      # an Intel Mac: GitHub often has no newer ones free, and both make the same app. It has no 3D, so there the check is only that the app opens
-      - name: Open it (Mac)
+      - name: Open it and play to the first tee (Mac)
         if: matrix.name == 'Mac'
         run: |
           hdiutil attach -quiet apps/desktop/dist/Fair-Line-Mac.dmg -mountpoint /tmp/dmg && cp -R "/tmp/dmg/Fair Line.app" /tmp/ && codesign --verify --deep "/tmp/Fair Line.app" && lipo -archs "/tmp/Fair Line.app/Contents/MacOS/Fair Line"

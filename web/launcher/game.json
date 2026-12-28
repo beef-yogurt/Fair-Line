@@ -1,12 +1,26 @@
 {
  "id": "fair-line",
- "version": "1.0.0",
- "build": "23ab2f76bdd5",
- "date": "2026-12-28T06:00:16.953Z",
- "size": 1120841,
- "sha256": "23ab2f76bdd517904cccc2a74947b77b3ac10bec4d09613a538c925f78fb3739",
- "zip": "fair-line-23ab2f76bdd5.zip",
+ "version": "2.0.0",
+ "build": "3cb3c4c35b4e",
+ "date": "2026-12-28T07:03:00.847Z",
+ "size": 1800572,
+ "sha256": "3cb3c4c35b4e0200f01c5c151162fccc4930189d6eeba128b3d16f41156ee600",
+ "zip": "fair-line-3cb3c4c35b4e.zip",
  "news": [
+  {
+   "version": "2.0.0",
+   "title": "33 courses",
+   "notes": [
+    "33 new courses in eight areas: autumn woods, castles, blossom trees, snow, palm lagoons, desert and night golf. They replace the first three.",
+    "Courses in the same area share one map. Drive the cart along the roads from one to the next, or pick one on the map.",
+    "Seven kinds of clubs with four choices each. Play to earn experience and open them.",
+    "18 colors for your clubs, each earned with a feat. Nothing is ever for sale.",
+    "A new rough iron that cuts through tall grass.",
+    "Boost is now a real nitrous burn, with twin jets, heat shimmer and a big sense of speed.",
+    "A round map turns with the cart. Tap it to see the whole area."
+   ],
+   "clips": []
+  },
   {
    "version": "1.0.0",
    "title": "First tee",

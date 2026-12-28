@@ -28,17 +28,32 @@ Pull past the ring for extra distance, but the needle speeds up. Prefer three ta
 | ![Planning a drive from above](pictures/plan.jpg) | ![The ball in the air](pictures/flight.jpg) |
 | ![Reading a putt on the slope grid](pictures/putt.jpg) | ![Driving the cart](pictures/drive.jpg) |
 
-## Three courses, 27 holes
+## 33 courses in eight areas
 
-| Course | |
+![Eight of the 33 courses](pictures/courses.jpg)
+
+| Area | Courses |
 |---|---|
-| **Meadow Loop** | Wide fairways and light wind. The guide line allows for the wind. |
-| **Cedar Bend** | Doglegs, guarded greens and water where you want to land. |
-| **Black Circuit** | Narrow, bendy and windy. Every shot needs a plan. |
+| **Harvest Woods** | Borough Green, Azalea Pines, Talon Ridge, Harbor Maples, Saltmarsh Head, Gridiron Park |
+| **The Highlands** | Kinloch Links, Stag Manor, Ivy Keep, Chalk Down, Smugglers Cove |
+| **Garden Coast** | Jardin Royal, Villa Sereno, Vintner's Walk |
+| **Blossom Coast** | Blossom Hollow, Heron Inlet, Moonrise Terrace |
+| **Snow Country** | Yuletide Lane, Edelhorn, Aurora Sound, Silver Onsen, Frostbite Links, Torchlight Run |
+| **Palm Coast** | Coral Lagoon, Mission Palms, Sunlit Bayou, Cypress Row |
+| **The Dry Lands** | Lion's Rest, Mirage Springs, Tomb Sands |
+| **The Hollows** | Hollow Moor, Lantern Marsh, Bonefire Bluffs |
+
+Every course has nine holes, and each is marked easygoing, skilled or expert.
+
+## Earn your clubs
+
+![Clubs and colors](pictures/clubs.jpg)
+
+There are seven kinds of clubs with four choices each. Every hole gives experience, and new levels open new clubs. Colors come from feats: make a birdie, finish a round in the snow, hole a long putt. Nothing is for sale.
 
 ## Take the cart
 
-Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it.
+Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the road to the next one and play it. Hold boost for a burst of nitrous.
 
 ![The cart](pictures/cart.jpg)
 

@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#10261d">
 <title>Fair Line</title>
-<meta name="description" content="Casual 3D golf. 27 holes, a cart to drive, and friends to play with.">
-<meta property="og:title" content="Fair Line"><meta property="og:description" content="Casual 3D golf. 27 holes, a cart to drive, and friends to play with."><meta property="og:image" content="https://beef-yogurt.github.io/Fair-Line/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Casual 3D golf. 33 courses, a cart to drive, and friends to play with.">
+<meta property="og:title" content="Fair Line"><meta property="og:description" content="Casual 3D golf. 33 courses, a cart to drive, and friends to play with."><meta property="og:image" content="https://beef-yogurt.github.io/Fair-Line/preview.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
@@ -24,7 +24,7 @@
 </div>
 <div id="players"></div>
 <div id="tagPin" class="tag"></div><div id="tagTarget" class="tag"></div>
-<div id="result"></div><div id="shot"></div><div id="toast" role="status"></div><div id="hint"></div>
+<div id="fade"></div><div id="result"></div><div id="shot"></div><div id="toast" role="status"></div><div id="hint"></div>
 
 <div id="pull"><svg id="pullSvg"><defs><linearGradient id="arcG"><stop offset="0" stop-color="#e4452f"/><stop offset=".34" stop-color="#f2c14e"/><stop offset=".5" stop-color="#7ddc6f"/><stop offset=".66" stop-color="#f2c14e"/><stop offset="1" stop-color="#e4452f"/></linearGradient></defs><path id="arc" fill="none" stroke="url(#arcG)"/><path id="arcMid" fill="none"/><line id="needle"/><line id="band"/><circle id="ring"/><circle id="ringIn"/><circle id="grip"/><path id="pullArrow"/></svg></div>
 <div id="meter"><div id="powerWrap"><div id="powerTrack"><div id="powerFill"></div><div id="powerTarget"></div></div><small id="powerLabel">Power</small></div><div id="accWrap"><div id="accTrack"><i id="accZone"></i><div id="accNeedle"></div></div><small>Strike in the middle</small></div></div>
@@ -45,16 +45,17 @@
 <div id="bag" class="pop"></div>
 <div id="spin" class="pop"><div id="spinPad"><u id="spinKnob"></u></div><div><b id="spinText">No spin</b><small>Drag on the ball. Top runs on, back checks, sides curve.</small><button id="spinReset" class="soft">Clear</button></div></div>
 
-<div id="drive"><div id="speed"><b id="kmh">0</b><small>km/h</small></div><button id="cartReset" class="go">Push cart upright</button><button id="cartExit" class="go">Back to golf</button>
+<div id="drive"><div id="speed"><b id="kmh">0</b><small>km/h</small></div><button id="cartReset" class="go">Push cart upright</button><button id="cartPlay" class="go"></button><button id="cartExit" class="go">Back to golf</button><button id="roundMap" aria-label="Open the map of this area"></button><div id="areaMap"></div>
   <div class="pads l"><button id="dL">◀</button><button id="dR">▶</button></div><div class="pads r"><button id="dB">Brake</button><button id="dN">Boost</button><button id="dG" class="big">Go</button></div></div>
 
 <section id="loading" class="screen on"><div><h1>Fair Line</h1><div class="bar"><i id="loadBar"></i></div><p id="loadText">Growing the trees</p></div></section>
-<section id="menu" class="screen"><div class="title"><h1><img src="assets/img/logo.webp" width="960" height="320" alt="Fair Line"></h1><p>27 holes, one good swing at a time.</p><nav><button id="b-resume" class="go">Continue round</button><button id="b-play" class="go">Play</button><button id="b-friends">Play with friends</button><button id="b-help">How to play</button><button id="b-settings">Settings</button><button id="b-exit" hidden>Quit</button></nav></div></section>
-<section id="courseSelect" class="screen veil"><div class="card wide"><header><h2>Choose a course</h2><button class="x" data-close>×</button></header><div id="courseList"></div></div></section>
-<section id="pause" class="screen veil"><div class="card"><header><h2>Paused</h2></header><nav><button id="p-resume" class="go">Resume</button><button id="p-cart">Drive the cart</button><button id="p-settings">Settings</button><button id="p-help">How to play</button><button id="p-quit">Quit to menu</button></nav></div></section>
+<section id="menu" class="screen"><div class="title"><h1><img src="assets/img/logo.webp" width="960" height="320" alt="Fair Line"></h1><p>33 courses, one good swing at a time.</p><nav><button id="b-resume" class="go">Continue round</button><button id="b-play" class="go">Play</button><button id="b-friends">Play with friends</button><button id="b-clubs">Clubs and colors</button><button id="b-help">How to play</button><button id="b-settings">Settings</button><button id="b-exit" hidden>Quit</button></nav></div></section>
+<section id="courseSelect" class="screen veil"><div class="card wide"><header><h2>Choose a course</h2><button class="x" data-close>×</button></header><div id="areaTabs" role="tablist"></div><div id="courseList" class="scroll"></div></div></section>
+<section id="pause" class="screen veil"><div class="card"><header><h2>Paused</h2></header><nav><button id="p-resume" class="go">Resume</button><button id="p-cart">Drive the cart</button><button id="p-clubs">Clubs and colors</button><button id="p-settings">Settings</button><button id="p-help">How to play</button><button id="p-quit">Quit to menu</button></nav></div></section>
 <section id="scorecard" class="screen veil"><div class="card wide"><header><h2 id="cardTitle">Scorecard</h2><button class="x" data-close>×</button></header><div class="scroll"><table id="cardTable"></table></div><h3>Shots this hole</h3><ol id="shotList"></ol></div></section>
-<section id="holeDone" class="screen low"><div class="card slim"><b id="hd-score"></b><p id="hd-detail"></p><button id="b-next" class="go">Next hole</button></div></section>
+<section id="holeDone" class="screen low"><div class="card slim"><b id="hd-score"></b><p id="hd-detail"></p><div id="hd-xp"></div><button id="b-next" class="go">Next hole</button></div></section>
 <section id="roundDone" class="screen veil"><div class="card wide"><header><h2 id="rd-title">Round complete</h2></header><p id="rd-score"></p><div class="scroll"><table id="rd-card"></table></div><nav class="row"><button id="b-again" class="go">Play again</button><button id="b-tomenu">Menu</button></nav></div></section>
+<section id="locker" class="screen veil"><div class="card wide"><header><h2>Clubs and colors</h2><button class="x" data-close>×</button></header><div id="lockerTop"></div><div id="lockerTabs" class="tabs" role="tablist"></div><div class="scroll" id="lockerBody"></div></div></section>
 <section id="help" class="screen veil"><div class="card wide"><header><h2>How to play</h2><button class="x" data-close>×</button></header><div class="scroll" id="helpBody"></div></div></section>
 <section id="settings" class="screen veil"><div class="card wide"><header><h2>Settings</h2><button class="x" data-close>×</button></header><div class="scroll" id="setBody"></div></div></section>
 <section id="friends" class="screen veil"><div class="card"><header><h2>Play with friends</h2><button class="x" data-close>×</button></header><div id="friendsBody"></div></div></section>
