@@ -1,12 +1,22 @@
 {
  "id": "fair-line",
- "version": "2.0.0",
- "build": "3cb3c4c35b4e",
- "date": "2026-12-28T07:03:00.847Z",
- "size": 1800572,
- "sha256": "3cb3c4c35b4e0200f01c5c151162fccc4930189d6eeba128b3d16f41156ee600",
- "zip": "fair-line-3cb3c4c35b4e.zip",
+ "version": "2.1.0",
+ "build": "b360d6f9987b",
+ "date": "2026-12-28T07:44:21.311Z",
+ "size": 2382377,
+ "sha256": "b360d6f9987b3e197a16aa08b419eb805fc41f32410cec16674be774065759f1",
+ "zip": "fair-line-b360d6f9987b.zip",
  "news": [
+  {
+   "version": "2.1.0",
+   "title": "Clubhouse tune",
+   "date": "2026-12-28",
+   "notes": [
+    "The menu has its own theme music. It fades out before you play.",
+    "Its volume has a slider in Settings."
+   ],
+   "clips": []
+  },
   {
    "version": "2.0.0",
    "title": "33 courses",
@@ -19,6 +29,7 @@
     "Boost is now a real nitrous burn, with twin jets, heat shimmer and a big sense of speed.",
     "A round map turns with the cart. Tap it to see the whole area."
    ],
+   "date": "2026-12-28",
    "clips": []
   },
   {
@@ -30,6 +41,7 @@
     "Drive the cart anywhere. It stays where you park it.",
     "Play with up to five friends. Share your code and take turns."
    ],
+   "date": "2026-12-28",
    "clips": []
   }
  ]
