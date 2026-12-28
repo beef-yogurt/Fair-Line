@@ -1,7 +1,7 @@
-# Makes every download from the finished game in web/. Windows, Mac and Linux apps are each started once to see that they reach the first tee, and only then added to the release.
+# Makes every download from the finished game on the build branch. Windows, Mac and Linux apps are each started once to see that they reach the first tee, and only then added to the release.
 name: Downloads
 on:
-  push: { branches: [main], paths: ['web/app/latest.json', 'apps/**', '.github/workflows/release.yml'] }
+  push: { branches: [main], paths: ['version.txt', '.github/workflows/release.yml'] }
   workflow_dispatch:
 permissions: { contents: write }
 concurrency: { group: downloads }
@@ -11,6 +11,7 @@ jobs:
     outputs: { version: '${{ steps.v.outputs.version }}' }
     steps:
       - uses: actions/checkout@v5
+        with: { ref: build }
       - id: v
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
@@ -26,6 +27,7 @@ jobs:
     name: ${{ matrix.name }}
     steps:
       - uses: actions/checkout@v5
+        with: { ref: build }
       - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - name: Build

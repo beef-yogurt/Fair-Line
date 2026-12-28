@@ -1,4 +1,4 @@
-# Fair Line
+![Fair Line](pictures/preview.jpg)
 
 Casual 3D golf. Pull the ball back, let go at the right moment, and drive the cart to wherever it landed.
 
@@ -13,7 +13,7 @@ Casual 3D golf. Pull the ball back, let go at the right moment, and drive the ca
 
 The apps work offline and update the game by themselves. On an iPhone or iPad, play in the browser: press Share, then **Add to Home Screen**.
 
-![Fair Line](pictures/preview.jpg)
+![Drifting the cart, a drive down the fairway and a putt](pictures/play.gif)
 
 ## One good swing
 
@@ -25,37 +25,51 @@ Pull past the ring for extra distance, but the needle speeds up. Prefer three ta
 
 | | |
 |---|---|
-| ![Planning a drive from above](pictures/plan.jpg) | ![The ball in the air](pictures/flight.jpg) |
+| ![Planning a drive from above](pictures/plan.jpg) | ![Looking down over the ball during a swing](pictures/swing.jpg) |
 | ![Reading a putt on the slope grid](pictures/putt.jpg) | ![Driving the cart](pictures/drive.jpg) |
 
-## 33 courses in eight areas
+## 48 courses in eight areas
 
-![Eight of the 33 courses](pictures/courses.jpg)
+![Twelve of the 48 courses](pictures/courses.jpg)
 
 | Area | Courses |
 |---|---|
 | **Harvest Woods** | Borough Green, Azalea Pines, Talon Ridge, Harbor Maples, Saltmarsh Head, Gridiron Park |
-| **The Highlands** | Kinloch Links, Stag Manor, Ivy Keep, Chalk Down, Smugglers Cove |
-| **Garden Coast** | Jardin Royal, Villa Sereno, Vintner's Walk |
-| **Blossom Coast** | Blossom Hollow, Heron Inlet, Moonrise Terrace |
+| **The Highlands** | Kinloch Links, Stag Manor, Ivy Keep, Chalk Down, Smugglers Cove, Barley Mill |
+| **Garden Coast** | Jardin Royal, Villa Sereno, Vintner's Walk, Lavender Hill, Marble Quay, Orchard Gate |
+| **Blossom Coast** | Blossom Hollow, Heron Inlet, Moonrise Terrace, Bamboo Crossing, Maple Shrine, Silk Harbor |
 | **Snow Country** | Yuletide Lane, Edelhorn, Aurora Sound, Silver Onsen, Frostbite Links, Torchlight Run |
-| **Palm Coast** | Coral Lagoon, Mission Palms, Sunlit Bayou, Cypress Row |
-| **The Dry Lands** | Lion's Rest, Mirage Springs, Tomb Sands |
-| **The Hollows** | Hollow Moor, Lantern Marsh, Bonefire Bluffs |
+| **Palm Coast** | Coral Lagoon, Mission Palms, Sunlit Bayou, Cypress Row, Flamingo Flats, Hurricane Point |
+| **The Dry Lands** | Lion's Rest, Mirage Springs, Tomb Sands, Copper Canyon, Painted Mesa, Stargazer Dunes |
+| **The Hollows** | Hollow Moor, Lantern Marsh, Bonefire Bluffs, Raven Abbey, Pumpkin Row, Witchwater |
 
 Every course has nine holes, and each is marked easygoing, skilled or expert.
 
-## Earn your clubs
+## Win tournaments, buy better clubs
 
-![Clubs and colors](pictures/clubs.jpg)
+| | |
+|---|---|
+| ![Tournaments](pictures/tour.jpg) | ![The pro shop](pictures/shop.jpg) |
 
-There are seven kinds of clubs with four choices each. Every hole gives experience, and new levels open new clubs. Colors come from feats: make a birdie, finish a round in the snow, hole a long putt. Nothing is for sale.
+There are 16 tournaments on four tours. You play nine holes against 23 other golfers and finish in the top 10 to win money. The first tour is free to enter.
+
+The pro shop sells drivers, woods, irons, wedges, putters and balls, five of each. They look and play like what they are made of: old persimmon, cast steel, titanium, carbon, milled copper. Better materials hit farther and forgive more. It is all play money, and nothing costs real money.
+
+After every hole a pencil writes your score on a paper scorecard. With friends, everyone's scores are on it, live.
+
+![The scorecard](pictures/card.jpg)
 
 ## Take the cart
 
-Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the road to the next one and play it. Hold boost for a burst of nitrous.
+Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the cart paths to the next one and play it.
 
-![The cart](pictures/cart.jpg)
+The land between the holes is made for driving: dunes, hollows, big sand pits, and grass ramps beside the cart roads. Take a ramp with the boost and you fly.
+
+![Jumping the cart off a grass ramp](pictures/jump.jpg)
+
+Without boost it's a quiet golf cart. Hold boost and all the power goes to the rear wheels: flick it sideways with the handbrake and hold the drift.
+
+![Drifting the cart](pictures/drift.gif)
 
 ## Play with friends
 
@@ -73,5 +87,7 @@ The apps don't come from an app store, so you may see a warning the first time.
 - **Android:** allow your browser to install apps when it asks. If Play Protect warns you, press **More details**, then **Install anyway**.
 
 ---
+
+This page shows the game. Its source is not published here.
 
 Copyright 2026 beef-yogurt. All rights reserved. Free assets are credited in [CREDITS.md](CREDITS.md).
