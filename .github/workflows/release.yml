@@ -1,0 +1,66 @@
+# Makes every download from the finished game in web/: Windows, Mac and Linux apps, each started once to see that it reaches the first tee, then released together with the Android app.
+name: Downloads
+on:
+  push: { branches: [main], paths: ['web/app/latest.json', 'apps/**', '.github/workflows/release.yml'] }
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: downloads }
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs: { version: '${{ steps.v.outputs.version }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - id: v
+        run: echo "version=$(jq -r .version web/app/latest.json)" >> "$GITHUB_OUTPUT"
+  apps:
+    needs: version
+    strategy: { fail-fast: false, matrix: { include: [{ os: windows-latest, name: Windows, file: Fair-Line-Windows.exe }, { os: macos-latest, name: Mac, file: Fair-Line-Mac.dmg }, { os: ubuntu-latest, name: Linux, file: Fair-Line-Linux.AppImage }] } }
+    runs-on: ${{ matrix.os }}
+    name: ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - name: Build
+        shell: bash
+        working-directory: apps/desktop
+        env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
+        run: |
+          cp ../../web/app/game.dat . && npm pkg set version="${{ needs.version.outputs.version }}" && npm ci --no-audit --no-fund
+          npx electron-builder --publish never
+          ls -la dist
+      - name: Install it and play to the first tee (Windows)
+        if: matrix.name == 'Windows'
+        run: |
+          Start-Process apps/desktop/dist/Fair-Line-Windows.exe -ArgumentList '/S' -Wait
+          $exe = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter 'Fair Line.exe' | Select-Object -First 1
+          if (-not $exe) { throw 'The installer did not install the game.' }
+          $out = "$env:RUNNER_TEMP/check.txt"; Start-Process $exe.FullName -ArgumentList "--check=$out", '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist' -Wait
+          $t = Get-Content $out; Write-Host $t; if (-not $t.StartsWith('ok')) { throw 'The game did not reach the tee.' }
+      - name: Open it and play to the first tee (Mac)
+        if: matrix.name == 'Mac'
+        run: |
+          hdiutil attach -quiet apps/desktop/dist/Fair-Line-Mac.dmg -mountpoint /tmp/dmg && cp -R "/tmp/dmg/Fair Line.app" /tmp/ && codesign --verify --deep "/tmp/Fair Line.app" && lipo -archs "/tmp/Fair Line.app/Contents/MacOS/Fair Line"
+          "/tmp/Fair Line.app/Contents/MacOS/Fair Line" --check=/tmp/check.txt --enable-unsafe-swiftshader --ignore-gpu-blocklist || true; cat /tmp/check.txt; grep -q ^ok /tmp/check.txt
+      - name: Start it and play to the first tee (Linux)
+        if: matrix.name == 'Linux'
+        run: |
+          sudo apt-get install -y -qq libfuse2t64 xvfb >/dev/null; chmod +x apps/desktop/dist/Fair-Line-Linux.AppImage
+          xvfb-run -a apps/desktop/dist/Fair-Line-Linux.AppImage --check=/tmp/check.txt --enable-unsafe-swiftshader --ignore-gpu-blocklist || true; cat /tmp/check.txt; grep -q ^ok /tmp/check.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: '${{ matrix.name }}', path: 'apps/desktop/dist/${{ matrix.file }}', if-no-files-found: error }
+  release:
+    needs: [version, apps]
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: '${{ github.token }}', V: '${{ needs.version.outputs.version }}' }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with: { path: files, merge-multiple: true }
+      - run: |
+          cp apps/Fair-Line-Android.apk files/; (cd files && sha256sum * > SHA256SUMS.txt); ls -la files
+          jq -r --arg v "$V" '"## What is new\n" + ([.news[] | select(.version == $v) | .notes[] | "- " + .] | join("\n"))' web/launcher/game.json > notes.md
+          printf '\n## Which file\n\n| Your device | File |\n|---|---|\n| Windows 10 or 11 | **Fair-Line-Windows.exe** |\n| Mac, Apple or Intel chip | **Fair-Line-Mac.dmg** |\n| Linux, 64-bit | **Fair-Line-Linux.AppImage** |\n| Android 8 or newer | **Fair-Line-Android.apk** |\n\nThe game keeps itself up to date after that. The apps are not signed by a store, so your device may warn you the first time. [How to open it](https://github.com/beef-yogurt/Fair-Line#if-your-device-warns-you)\n' >> notes.md
+          gh release view "v$V" >/dev/null 2>&1 || gh release create "v$V" --target "$GITHUB_SHA" --latest --title "Fair Line $V" --notes-file notes.md
+          gh release edit "v$V" --notes-file notes.md; gh release upload "v$V" files/* --clobber

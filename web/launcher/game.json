@@ -1,0 +1,22 @@
+{
+ "id": "fair-line",
+ "version": "1.0.0",
+ "build": "23ab2f76bdd5",
+ "date": "2026-12-28T06:00:16.953Z",
+ "size": 1120841,
+ "sha256": "23ab2f76bdd517904cccc2a74947b77b3ac10bec4d09613a538c925f78fb3739",
+ "zip": "fair-line-23ab2f76bdd5.zip",
+ "news": [
+  {
+   "version": "1.0.0",
+   "title": "First tee",
+   "notes": [
+    "27 holes on three courses, from easygoing to expert.",
+    "Pull the ball back into the ring and let go when the needle crosses the middle.",
+    "Drive the cart anywhere. It stays where you park it.",
+    "Play with up to five friends. Share your code and take turns."
+   ],
+   "clips": []
+  }
+ ]
+}
