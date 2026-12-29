@@ -13,7 +13,7 @@ Casual 3D golf. Pull the ball back, let go at the right moment, and drive the ca
 
 The apps work offline and update the game by themselves. On an iPhone or iPad, play in the browser: press Share, then **Add to Home Screen**.
 
-![Passing a groundskeeper, a jump over a hill, a drive and a putt](pictures/play.gif)
+![Two of the courses, a jump with the cart, a drive and a putt](pictures/play.gif)
 
 ## One good swing
 
@@ -72,9 +72,9 @@ After every hole a pencil writes your score on a paper scorecard. With friends, 
 
 Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the cart paths to the next one and play it.
 
-The land between the holes is made for driving: round hills, dips and big sand pits. Take a hill with the boost and you fly. Hit a tree and you bounce or spin.
+Every course has a landscape of its own, from valleys and long ridges to dunes, terraces and mesas, and you can drive all over it. Take a crest with the boost and you fly. Hit a tree and you bounce or spin.
 
-![Boosting the cart up a hill](pictures/hills.jpg)
+![Boosting the cart over the land](pictures/hills.jpg)
 
 Without boost it's a quiet golf cart. Hold boost and all the power goes to the rear wheels: flick it sideways with the handbrake and hold the drift.
 
