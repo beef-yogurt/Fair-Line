@@ -13,11 +13,11 @@ Casual 3D golf. Pull the ball back, let go at the right moment, and drive the ca
 
 The apps work offline and update the game by themselves. On an iPhone or iPad, play in the browser: press Share, then **Add to Home Screen**.
 
-![Drifting the cart, a drive down the fairway and a putt](pictures/play.gif)
+![Passing a groundskeeper, a jump over a hill, a drive and a putt](pictures/play.gif)
 
 ## One good swing
 
-1. **Pick your spot.** Drag the target to where the ball should land. The club changes to suit.
+1. **Pick your spot.** Drag the target to where the ball should land. The colors around it show where a perfect, good or badly timed shot comes down.
 2. **Pull the ball back** until it sits in the ring.
 3. **Let go** when the needle crosses the middle.
 
@@ -45,6 +45,15 @@ Pull past the ring for extra distance, but the needle speeds up. Prefer three ta
 
 Every course has nine holes, and each is marked easygoing, skilled or expert.
 
+## You're not alone out there
+
+| | |
+|---|---|
+| ![Two golfers on a tee](pictures/golfers.jpg) | ![Golfers in their cart](pictures/ride.jpg) |
+| ![A groundskeeper planting flowers](pictures/crew.jpg) | ![A golfer cheers after a putt](pictures/cheer.jpg) |
+
+Other golfers play the other holes. They walk, swing, putt, cheer and drive their own carts, and jump aside if you get too close. Now and then a groundskeeper drives up in a small truck to plant flowers or rake a bunker.
+
 ## Win tournaments, buy better clubs
 
 | | |
@@ -53,7 +62,7 @@ Every course has nine holes, and each is marked easygoing, skilled or expert.
 
 There are 16 tournaments on four tours. You play nine holes against 23 other golfers and finish in the top 10 to win money. The first tour is free to enter.
 
-The pro shop sells drivers, woods, irons, wedges, putters and balls, five of each. They look and play like what they are made of: old persimmon, cast steel, titanium, carbon, milled copper. Better materials hit farther and forgive more. It is all play money, and nothing costs real money.
+The pro shop sells drivers, woods, irons, wedges, putters and balls, five of each. They look and play like what they are made of: old persimmon, cast steel, titanium, carbon, milled copper. Better materials hit farther and forgive more, and every card shows what changes. It is all play money, and nothing costs real money.
 
 After every hole a pencil writes your score on a paper scorecard. With friends, everyone's scores are on it, live.
 
@@ -63,7 +72,7 @@ After every hole a pencil writes your score on a paper scorecard. With friends, 
 
 Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the cart paths to the next one and play it.
 
-The land between the holes is made for driving: round hills, dips and big sand pits. Take a hill with the boost and you fly.
+The land between the holes is made for driving: round hills, dips and big sand pits. Take a hill with the boost and you fly. Hit a tree and you bounce or spin.
 
 ![Boosting the cart up a hill](pictures/hills.jpg)
 
