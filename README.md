@@ -70,21 +70,21 @@ After every hole a pencil writes your score on a paper scorecard. With friends, 
 
 ## Take the cart
 
-Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the cart paths to the next one and play it.
+Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the cart paths to the next one and play it. After a hole the game takes you to the next tee, or you can choose in the settings to drive there yourself.
 
-Every course has a landscape of its own, from valleys and long ridges to dunes, terraces and mesas, and you can drive all over it. Take a crest with the boost and you fly. Groves, boulders, wildflowers and old stone walls fill the land between the holes.
+Every course has a landscape of its own, from valleys and long ridges to dunes, terraces and mesas, and you can drive all over it. Take a crest with the boost and you fly. Hit a tree and you bounce or spin. Drive into a pond and the cart floats, fills up and gets stuck, and you start again from the shore. Groves, boulders, wildflowers and old stone walls fill the land between the holes.
 
 ## A landmark on every course
 
 ![Twelve of the landmarks](pictures/landmarks.jpg)
 
-Bridges, ruins, giant trees, rock arches, waterfalls, castles, a shipwreck: each of the 48 courses has one of its own. Drive up and have a look.
+Bridges, ruins, giant trees, rock arches, waterfalls, castles, a shipwreck: each of the 48 courses has one of its own, in a place that fits it. A stream feeds the waterfall, the castle has its town, and the ferris wheel stands in the middle of a fair. Drive up and have a look.
 
 ## Weather
 
 Fog in the morning, rain that builds up and passes, snow in the mountains, sand in the desert, and now and then a rainbow. Wet grass stops the ball sooner. If you only want sunshine, choose it in the settings.
 
-![Driving the cart in the rain](pictures/rain.jpg) Hit a tree and you bounce or spin.
+![Driving the cart in the rain](pictures/rain.jpg)
 
 ![Boosting the cart over the land](pictures/hills.jpg)
 
