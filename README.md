@@ -72,7 +72,13 @@ After every hole a pencil writes your score on a paper scorecard. With friends, 
 
 Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the cart paths to the next one and play it.
 
-Every course has a landscape of its own, from valleys and long ridges to dunes, terraces and mesas, and you can drive all over it. Take a crest with the boost and you fly. Hit a tree and you bounce or spin.
+Every course has a landscape of its own, from valleys and long ridges to dunes, terraces and mesas, and you can drive all over it. Take a crest with the boost and you fly. Groves, boulders, wildflowers and old stone walls fill the land between the holes.
+
+## Weather
+
+Fog in the morning, rain that builds up and passes, snow in the mountains, sand in the desert, and now and then a rainbow. Wet grass stops the ball sooner. If you only want sunshine, choose it in the settings.
+
+![Driving the cart in the rain](pictures/rain.jpg) Hit a tree and you bounce or spin.
 
 ![Boosting the cart over the land](pictures/hills.jpg)
 
