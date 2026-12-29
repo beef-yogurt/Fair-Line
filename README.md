@@ -63,9 +63,9 @@ After every hole a pencil writes your score on a paper scorecard. With friends, 
 
 Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the cart paths to the next one and play it.
 
-The land between the holes is made for driving: dunes, hollows, big sand pits, and grass ramps beside the cart roads. Take a ramp with the boost and you fly.
+The land between the holes is made for driving: round hills, dips and big sand pits. Take a hill with the boost and you fly.
 
-![Jumping the cart off a grass ramp](pictures/jump.jpg)
+![Boosting the cart up a hill](pictures/hills.jpg)
 
 Without boost it's a quiet golf cart. Hold boost and all the power goes to the rear wheels: flick it sideways with the handbrake and hold the drift.
 
