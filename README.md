@@ -94,11 +94,9 @@ Without boost it's a quiet golf cart. Hold boost and all the power goes to the r
 
 ## The driving range
 
-![Your own bay on the third floor, with other golfers beside you](pictures/range.jpg)
+![Your bay on the second floor](pictures/range.jpg)
 
-Three floors of open bays, a netted field and glowing targets from 25 to 185 yards, with rings like a dartboard. Pick a target and hit it: the closer to the middle, the more points. Your ball draws a bright trail, with its speed, carry, height and curve beside it, while other people hit theirs from the bays around you.
-
-Five games: **Classic**, **High stakes**, **Lucky target**, **Open field** and **Closest to the pin**. Play alone against your best score, or with up to six people in turns. By day, in the evening or at night.
+Three floors of open bays curve around a big netted field. You stand on the second floor and hit as many balls as you like, while other people do the same around you. Your ball draws a bright trail, with its speed, carry, height and curve beside it, and your longest one stays on the screen. Alone or in turns with up to six people, by day, at sunset or at night.
 
 ![The range from the field](pictures/range-field.jpg)
 
