@@ -94,6 +94,10 @@ Without boost it's a quiet golf cart. Hold boost and all the power goes to the r
 
 ## Play with friends
 
+**On one device:** up to six people take turns with the same controller, mouse or screen. Everyone has their own ball color and score. On a TV or projector you can make the text and buttons bigger, and pull them in from the edges.
+
+**Online:**
+
 Press **Play with friends** and share your five-letter code. Up to six people take turns, each with their own ball color and a cart with a bag to match. Nobody needs an account. Browser, computer and phone players can all join the same game.
 
 Works with mouse and keyboard, a controller, or touch. Every key can be changed.
