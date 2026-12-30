@@ -1,6 +1,6 @@
 ![Fair Line](pictures/preview.jpg)
 
-Casual 3D golf. Pull the ball back, let go at the right moment, and drive the cart to wherever it landed.
+Casual 3D golf. Pull the ball, let go at the right moment, and drive the cart to wherever it landed.
 
 ### [Play in your browser](https://beef-yogurt.github.io/Fair-Line/)
 
@@ -17,11 +17,11 @@ The apps work offline and update the game by themselves. On an iPhone or iPad, p
 
 ## One good swing
 
-1. **Pick your spot.** Drag the target to where the ball should land. The colors around it show where a perfect, good or badly timed shot comes down.
-2. **Pull the ball back** until it sits in the ring.
+1. **Pick your spot.** Drag the target to where the ball should land. The rings show where a perfect, great, good or badly timed shot comes down.
+2. **Pull the ball** away from the club until it sits in the ring.
 3. **Let go** when the needle crosses the middle.
 
-Pull past the ring for extra distance, but the needle speeds up. Prefer three taps? That's in the settings.
+Pull past the ring for extra distance, but the needle speeds up. Tap the little ball to add topspin, backspin or sidespin, and watch the windsock. Prefer three taps? That's in the settings.
 
 | | |
 |---|---|
