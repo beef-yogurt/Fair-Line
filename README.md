@@ -92,6 +92,16 @@ Without boost it's a quiet golf cart. Hold boost and all the power goes to the r
 
 ![Drifting the cart](pictures/drift.gif)
 
+## The driving range
+
+![Your own bay on the third floor, with other golfers beside you](pictures/range.jpg)
+
+Three floors of open bays, a netted field and glowing targets from 25 to 185 yards, with rings like a dartboard. Pick a target and hit it: the closer to the middle, the more points. Your ball draws a bright trail, with its speed, carry, height and curve beside it, while other people hit theirs from the bays around you.
+
+Five games: **Classic**, **High stakes**, **Lucky target**, **Open field** and **Closest to the pin**. Play alone against your best score, or with up to six people in turns. By day, in the evening or at night.
+
+![The range from the field](pictures/range-field.jpg)
+
 ## Play with friends
 
 **On one device:** up to six people take turns with the same controller, mouse or screen. Everyone has their own ball color and score. On a TV or projector you can make the text and buttons bigger, and pull them in from the edges.
