@@ -18,7 +18,7 @@ The apps work offline and update the game by themselves. On an iPhone or iPad, p
 ## One good swing
 
 1. **Pick your spot.** Drag the target to where the ball should land. The rings show where a perfect, great, good or badly timed shot comes down.
-2. **Pull the ball** away from the club until it sits in the ring.
+2. **Pull back,** away from the target, until you are in the ring. The arrow shows where the ball will go.
 3. **Let go** when the needle crosses the middle.
 
 Pull past the ring for extra distance, but the needle speeds up. Tap the little ball to add topspin, backspin or sidespin, and watch the windsock. Prefer three taps? That's in the settings.
