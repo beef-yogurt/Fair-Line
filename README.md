@@ -88,7 +88,7 @@ Fog in the morning, rain that builds up and passes, snow in the mountains, sand 
 
 ![Boosting the cart over the land](pictures/hills.jpg)
 
-Without boost it's a quiet golf cart. Hold boost and all the power goes to the rear wheels: flick it sideways with the handbrake and hold the drift. It leaves skid marks on the grass. Take a corner too fast and the cart comes up on two wheels, and with some steering you can keep it there.
+Without boost it's a quiet golf cart. Hold boost and all the power goes to the rear wheels. The cart is heavy and holds its line through a corner. Pull the handbrake and the tail slides round, with skid marks on the grass. Cross a steep bank or a bump too fast and it comes up on two wheels, or rolls right over.
 
 ![Drifting the cart](pictures/drift.gif)
 
