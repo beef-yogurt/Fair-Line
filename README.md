@@ -17,16 +17,16 @@ The apps work offline and update the game by themselves. On an iPhone or iPad, p
 
 ## One good swing
 
-1. **Pick your spot.** Drag the target to where the ball should land. The rings show where a perfect, great, good or badly timed shot comes down.
-2. **Pull back,** away from the target, until you are in the ring. The arrow shows where the ball will go.
+1. **Pick your spot.** Drag the target to where the ball should land. The first spot is only a rough idea. The rings show where a perfect, great, good or badly timed shot comes down.
+2. **Pull back,** away from the target, until you are in the ring. Go a little up or down as well and the ball curves that way.
 3. **Let go** when the needle crosses the middle.
 
-Pull past the ring for extra distance, but the needle speeds up. Tap the little ball to add topspin, backspin or sidespin, and watch the windsock. Prefer three taps? That's in the settings.
+Pull past the ring for extra distance, but the needle rushes and shakes. Tap the little ball to add topspin, backspin or sidespin. The line knows nothing about the wind: watch the windsock, and count in rings how far to aim against it. On the green, pull back and go left or right to turn the line until it glows gold. Prefer three taps? That's in the settings.
 
 | | |
 |---|---|
 | ![Planning a drive from above](pictures/plan.jpg) | ![Looking down over the ball during a swing](pictures/swing.jpg) |
-| ![Reading a putt on the slope grid](pictures/putt.jpg) | ![Driving the cart](pictures/drive.jpg) |
+| ![Reading a putt](pictures/putt.jpg) | ![Driving the cart](pictures/drive.jpg) |
 
 ## 48 courses in eight areas
 
