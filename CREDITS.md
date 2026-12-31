@@ -9,3 +9,9 @@
 
 ## Adding recorded sounds
 Put files in `assets/audio/` and name them in `assets/audio/sounds.json`. A name takes one file, or `{ "takes": [several files], "rate": 1, "gain": 1, "under": 0.3 }`, where `under` keeps some of the built sound underneath. Names: driver, wood, iron, wedge, bunker, putt, land, plug, knock, leaves, trunk, rim, cup, splash, thud, clap, softclap, cheer, ovation, aww, swing, birds.
+
+## 3D models and file readers
+- Park bench (`assets/models/bench.glb`): CC0 1.0, from the Real 3D Models collection (github.com/ChrisWu132/real-3d-models).
+- Draco decoder (`assets/lib/draco_*`): Google, Apache License 2.0.
+- Basis Universal transcoder (`assets/lib/basis_*`): Binomial, Apache License 2.0.
+- People (`assets/people.bin`, `assets/img/person*.webp`, `folds*.webp`): bodies, skin, hair and clothes from MakeHuman (makehumancommunity.org), CC0 1.0, by way of the packed files of the humanforge project, CC0 1.0. Reshaped, dressed and recoloured for Fair Line by `tools/build-people.py`.
