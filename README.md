@@ -23,7 +23,7 @@ The apps work offline and update the game by themselves. On an iPhone or iPad, p
 
 Pull past the ring for extra distance, but the needle rushes and shakes. Tap the little ball to add topspin, backspin or sidespin. The line knows nothing about the wind: watch the windsock, and count in rings how far to aim against it.
 
-On the green, pull back and a line rolls out over the grass, bending with every slope. Turn it left or right until it runs into the hole and glows blue. Pull too hard and the end turns red: the ball runs past, or spins round the edge and stays out.
+On the green, pull back and a thin line rolls out over the grass, bending with every slope. Turn it left or right until it runs into the hole and glows blue, and let go when the needle is in the middle of the half moon. Pull too hard and the end turns red: the ball runs past, or spins round the edge and stays out.
 
 Prefer three taps? That's in the settings.
 
@@ -64,15 +64,15 @@ Other golfers play the other holes. They walk, swing, putt, cheer and drive thei
 
 Every day there is one hole for everybody, with the same wind, flag and clubs, and you get one try. Send your score to a friend, and the link shows them what to beat.
 
-## Win tournaments, buy better clubs
+## Climb the ranking, buy better clubs
 
 | | |
 |---|---|
 | ![Tournaments](pictures/tour.jpg) | ![The pro shop](pictures/shop.jpg) |
 
-There are 16 tournaments on four tours. You play nine holes against 23 other golfers and finish in the top 10 to win money. The first tour is free to enter.
+Tournaments are one against one, over three holes. Forty golfers are on the ranking, and you start at the bottom. Pick someone above you, take fewer strokes than they do, and you take their place. Numbers 30, 20, 10 and 1 each come with a prize for your cart that you can't buy.
 
-The pro shop sells drivers, woods, irons, wedges, putters and balls, five of each. They look and play like what they are made of: old persimmon, cast steel, titanium, carbon, milled copper. Better materials hit farther and forgive more, and every card shows what changes. It is all play money, and nothing costs real money.
+The pro shop sells drivers, woods, irons, wedges, putters and balls, five of each. They look and play like what they are made of: old persimmon, cast steel, titanium, carbon, milled copper. Better materials hit farther and forgive more, and every card shows what changes. Your cart has a side of its own, with six paints, six sets of wheels and six boosts. It is all play money, and nothing costs real money.
 
 After every hole a pencil writes your score on a paper scorecard. With friends, everyone's scores are on it, live.
 
@@ -80,7 +80,7 @@ After every hole a pencil writes your score on a paper scorecard. With friends, 
 
 ## Take the cart
 
-Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. All courses in an area share one map, so you can follow the cart paths to the next one and play it. After a hole the game takes you to the next tee, or you can choose in the settings to drive there yourself.
+Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. Every course has one cart path that loops all the way around it. After a hole the game takes you to the next tee, or you can choose in the settings to drive there yourself.
 
 Every course has a landscape of its own, from valleys and long ridges to dunes, terraces and mesas, and you can drive all over it. Take a crest with the boost and you fly. Hit a tree and you bounce or spin. Drive into a pond and the cart floats, fills up and gets stuck, and you start again from the shore. Groves, boulders, wildflowers and old stone walls fill the land between the holes.
 
@@ -98,7 +98,13 @@ Fog in the morning, rain that builds up and passes, snow in the mountains, sand 
 
 ![Boosting the cart over the land](pictures/hills.jpg)
 
-Without boost it's a quiet electric golf cart. Hold boost and a little gas engine wakes up, with real flames, and it keeps on pulling. The cart is heavy and holds its line through a corner. Pull the handbrake and the tail slides round, with skid marks on the grass. Cross a steep bank or a bump too fast and it comes up on two wheels, or rolls right over, and you fly out.
+Without boost it's a quiet electric golf cart. Hold boost and a little gas engine wakes up, with real flames, and it keeps on pulling. The cart holds its line through a corner. Pull the handbrake and the tail swings round, with skid marks on the grass. Cross a steep bank or a bump too fast and it comes up on two wheels, or rolls right over, and you fly out.
+
+## Race the other golfers
+
+Pull up next to someone's cart and hold gas and brake together for a burnout. They answer with one of their own, and then it's once around the whole course. They boost, cut corners and lean on you. They also crash: into a tree, or because you hit them. Then they fly out, run back and push their cart on its wheels again.
+
+![Chasing another golfer to the next gate](pictures/race.jpg)
 
 ![The cart rolls over and the driver falls out](pictures/thrown.jpg)
 
