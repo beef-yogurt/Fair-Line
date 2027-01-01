@@ -18,10 +18,14 @@ The apps work offline and update the game by themselves. On an iPhone or iPad, p
 ## One good swing
 
 1. **Pick your spot.** Drag the target to where the ball should land. The first spot is only a rough idea. The rings show where a perfect, great, good or badly timed shot comes down.
-2. **Pull back,** away from the target, until you are in the ring. Go a little up or down as well and the ball curves that way.
-3. **Let go** when the needle crosses the middle.
+2. **Pull back,** away from the target, until you are in the ring. Go a little up or down as well and the ball curves that way. A small map shows where it would go.
+3. **Let go** when the needle is in the yellow.
 
-Pull past the ring for extra distance, but the needle rushes and shakes. Tap the little ball to add topspin, backspin or sidespin. The line knows nothing about the wind: watch the windsock, and count in rings how far to aim against it. On the green, pull back and go left or right to turn the line until it glows gold. Prefer three taps? That's in the settings.
+Pull past the ring for extra distance, but the needle rushes and shakes. Tap the little ball to add topspin, backspin or sidespin. The line knows nothing about the wind: watch the windsock, and count in rings how far to aim against it.
+
+On the green, pull back and a line rolls out over the grass, bending with every slope. Turn it left or right until it runs into the hole and glows blue. Pull too hard and the end turns red: the ball runs past, or spins round the edge and stays out.
+
+Prefer three taps? That's in the settings.
 
 | | |
 |---|---|
@@ -53,6 +57,10 @@ Every course has nine holes, and each is marked easygoing, skilled or expert.
 | ![A groundskeeper planting flowers](pictures/crew.jpg) | ![A golfer cheers after a putt](pictures/cheer.jpg) |
 
 Other golfers play the other holes. They walk, swing, putt, cheer and drive their own carts, and jump aside if you get too close. Now and then a groundskeeper drives up in a small truck to plant flowers or rake a bunker.
+
+## The daily hole
+
+Every day there is one hole for everybody, with the same wind, flag and clubs, and you get one try. Send your score to a friend, and the link shows them what to beat.
 
 ## Win tournaments, buy better clubs
 
@@ -88,7 +96,7 @@ Fog in the morning, rain that builds up and passes, snow in the mountains, sand 
 
 ![Boosting the cart over the land](pictures/hills.jpg)
 
-Without boost it's a quiet golf cart. Hold boost and all the power goes to the rear wheels. The cart is heavy and holds its line through a corner. Pull the handbrake and the tail slides round, with skid marks on the grass. Cross a steep bank or a bump too fast and it comes up on two wheels, or rolls right over.
+Without boost it's a quiet electric golf cart. Hold boost and a little gas engine wakes up, with real flames, and it keeps on pulling. The cart is heavy and holds its line through a corner. Pull the handbrake and the tail slides round, with skid marks on the grass. Cross a steep bank or a bump too fast and it comes up on two wheels, or rolls right over.
 
 ![Drifting the cart](pictures/drift.gif)
 
