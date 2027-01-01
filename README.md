@@ -34,6 +34,8 @@ Prefer three taps? That's in the settings.
 
 ## 48 courses in eight areas
 
+![A course from the air](pictures/course.jpg)
+
 ![Twelve of the 48 courses](pictures/courses.jpg)
 
 | Area | Courses |
@@ -96,7 +98,9 @@ Fog in the morning, rain that builds up and passes, snow in the mountains, sand 
 
 ![Boosting the cart over the land](pictures/hills.jpg)
 
-Without boost it's a quiet electric golf cart. Hold boost and a little gas engine wakes up, with real flames, and it keeps on pulling. The cart is heavy and holds its line through a corner. Pull the handbrake and the tail slides round, with skid marks on the grass. Cross a steep bank or a bump too fast and it comes up on two wheels, or rolls right over.
+Without boost it's a quiet electric golf cart. Hold boost and a little gas engine wakes up, with real flames, and it keeps on pulling. The cart is heavy and holds its line through a corner. Pull the handbrake and the tail slides round, with skid marks on the grass. Cross a steep bank or a bump too fast and it comes up on two wheels, or rolls right over, and you fly out.
+
+![The cart rolls over and the driver falls out](pictures/thrown.jpg)
 
 ![Drifting the cart](pictures/drift.gif)
 
