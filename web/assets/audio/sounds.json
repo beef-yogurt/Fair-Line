@@ -1,0 +1,10 @@
+{ "cheer": "clap-gallery.mp3", "clap": "clap-warm.mp3", "softclap": "clap-soft.mp3", "ovation": "clap-ovation.mp3", "cup": "cup.mp3",
+  "driver": { "takes": ["driver-1.mp3", "driver-2.mp3", "driver-3.mp3"], "gain": 0.8, "under": 0.35 },
+  "wood": { "takes": ["driver-2.mp3", "driver-3.mp3", "iron-1.mp3"], "rate": 0.92, "gain": 0.75, "under": 0.3 },
+  "iron": { "takes": ["iron-1.mp3", "iron-2.mp3", "iron-3.mp3", "iron-4.mp3"], "gain": 0.72 },
+  "wedge": { "takes": ["iron-2.mp3", "iron-3.mp3"], "rate": 0.88, "gain": 0.6, "under": 0.6 },
+  "splash": { "takes": ["splash.mp3"], "gain": 0.75, "under": 0.35 }, "thud": { "takes": ["thud.mp3"], "gain": 0.8 }, "leaves": { "takes": ["leaves.mp3"], "gain": 0.7, "under": 0.8 }, "birds": "birds.mp3",
+  "rain": "rain.mp3", "gale": "gale.mp3", "thunder": "thunder.mp3", "falls": "falls.mp3",
+  "strain-rubber": { "takes": ["strain-rubber.mp3"], "gain": 0.5 },
+  "engine": "engine.mp3", "skid": "skid.mp3", "pop": { "takes": ["pop.mp3"], "gain": 0.62 }, "flame": { "takes": ["flame.mp3"], "gain": 0.9 },
+  "crash": { "takes": ["hit-crash1.mp3", "hit-crash2.mp3"], "gain": 0.9 }, "plank": { "takes": ["hit-plank.mp3"], "gain": 0.55 }, "clang": { "takes": ["hit-clang.mp3"], "gain": 0.8 }, "bin": { "takes": ["hit-bin.mp3"], "gain": 0.7 }, "can": { "takes": ["hit-can.mp3"], "gain": 0.45 } }

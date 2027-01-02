@@ -1,0 +1,82 @@
+{
+ "id": "fair-line",
+ "version": "2.25.0",
+ "build": "b602e40dc330",
+ "date": "2027-01-02T03:56:45.309Z",
+ "size": 12630411,
+ "sha256": "b602e40dc330735d8f92f277af1924429769fe2fbffcfb919ebc3ccf032264cc",
+ "zip": "fair-line-b602e40dc330.zip",
+ "news": [
+  {
+   "version": "2.25.0",
+   "title": "Knock things over, a new look and phone controls",
+   "date": "2027-01-01",
+   "notes": [
+    "Drive through things and they move. Benches, trash cans, lamps, signs, fences and pumpkins get bumped, thrown and broken, with sounds of their own.",
+    "Driving on a phone is new. One thumb on the stick does all the driving, with big buttons for Boost, Brake and Drift. Prefer a steering wheel, or a cart that drives by itself? Both are in Settings.",
+    "Your cart waits for you. Leave it alone and it stands behind you at every ball. Drive it and it stays where you got out.",
+    "At the ball, the target is painted on the grass. Trees and hills hide it.",
+    "Trees look round and full from far away, and every tree on the course throws a shadow.",
+    "Runs smoothly on more devices. The game finds the best picture for yours by itself.",
+    "The timing needle is a little faster. The target stays big on later shots too.",
+    "Putting uses the same bullseye as your other shots.",
+    "Boost now always pushes you forward. Tug the handbrake first for a donut. The exhaust flames make a soft sound.",
+    "The ball leaves a trail of moving air, and balls splash into the water on the main menu.",
+    "A real night sky, with shooting stars that look right. New flowers, and trees and grass that sway a little.",
+    "Every golfer has their own legs, shoes and stance, and a new portrait.",
+    "A tidier scorecard, and Perfect and Great go away by themselves."
+   ],
+   "clips": []
+  },
+  {
+   "version": "2.24.0",
+   "title": "Cart races, one on one tournaments and a new menu",
+   "date": "2027-01-01",
+   "notes": [
+    "Race another golfer: pull up next to their cart and hold W and S for a burnout. They answer with one of their own, and off you go, once around the whole course. They boost, cut corners and lean on you. A pin shows the next gate and how far it is.",
+    "They crash too. Into a tree, or because you hit them hard: out they fly, and they have to run back, push the cart on its wheels and catch up.",
+    "Run into a golfer with the cart and they go flying. They get up, look at you, and go back to their game.",
+    "Tournaments are now one against one. There is a ranking of forty golfers. Pick someone above you, play three holes, and take their place if you win.",
+    "Spend your money on your cart: paint, wheels with more grip, and a stronger boost. Friends online see your paint and wheels.",
+    "Four prizes for climbing the ranking, at numbers 30, 20, 10 and 1. You can't buy them anywhere.",
+    "Every surface grips in its own way. Pavement gets you up to speed faster. On grass the cart now goes where you steer. It only slides while you hold the handbrake, and that stops you twice as fast.",
+    "Every course has one cart loop of its own. No road leads to another course, so nothing loads while you drive.",
+    "Putting: a thin line, no pull toward the hole, flatter greens and a new half moon for your timing. The needle of the swing is now one thick line, and you hear its tick over the stretching.",
+    "A new main menu with your picture, your money and your place on the ranking. Hit as many balls on it as you like.",
+    "Flames come out of the pipes only when it changes gear, the pipes stay hidden until you boost, tires smoke like tires, and mist hides what lies beyond the course."
+   ],
+   "clips": []
+  },
+  {
+   "version": "2.23.0",
+   "title": "A new sky, a real horizon and a daily hole",
+   "date": "2026-12-31",
+   "notes": [
+    "Every course now has land beyond it: ruined citadels, snowy peaks and waterfalls, a sleeping volcano and sea stacks, or red mesas and stone arches.",
+    "A new sky, worked out from how sunlight scatters in the air. The clouds drift with the wind.",
+    "The cart drives like a golf cart: a quiet electric motor, soft springs that lean and dive, and a beeper in reverse. Hold Boost and a little gas engine wakes up, with real flames, and pops when you let go after a long run.",
+    "A new swing: a bullseye around the ball, a needle, and a power bar that turns red when you overdo it. A small map shows the same flight as the line you aimed with. Neither knows about the wind, so you allow for that yourself.",
+    "New putting: pull back and the line rolls over the green as the ball would, bending with every slope. It turns blue when the putt would drop and red at the end when you hit it too hard.",
+    "The daily hole: everyone gets the same hole, wind, flag and clubs, and one try. Send your score to a friend, and the link shows them what to beat.",
+    "Golf balls you hit on the main menu now get smaller with distance. In play the ball draws a ribbon that takes on some color from its spin. Grass, sand and water splash like they should.",
+    "Playing online, friends see your cart roll over and you flying out. And the picture no longer stops for a moment when another golfer holes a putt."
+   ],
+   "clips": []
+  },
+  {
+   "version": "2.22.0",
+   "title": "New holes, a livelier swing and a real pro shop",
+   "date": "2026-12-31",
+   "notes": [
+    "All 432 holes are new. Each has a safe way round and a brave way across.",
+    "The pull bends like rubber, and the needle swings, ticks and shakes when you overpower a shot. Pull up or down to curve the ball.",
+    "Five equal rings on the target, and a line that knows nothing about the wind. Count the wind in rings. Easy courses have little of it, hard ones a lot.",
+    "On the green you turn the line by pulling left or right.",
+    "Roll the cart over and you may be thrown out. Full lock and Boost from a stop makes a donut.",
+    "The pro shop is a counter in a sporting goods store, with new pictures of every club and ball.",
+    "The small map is a picture from the air, and zooming all the way out shows the whole course among the clouds."
+   ],
+   "clips": []
+  }
+ ]
+}

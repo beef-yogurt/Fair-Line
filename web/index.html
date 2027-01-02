@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#10261d">
+<title>Fair Line</title>
+<meta name="description" content="Casual 3D golf. 48 courses, a cart to drive, and friends to play with.">
+<meta property="og:title" content="Fair Line"><meta property="og:description" content="Casual 3D golf. 48 courses, a cart to drive, and friends to play with."><meta property="og:image" content="https://beef-yogurt.github.io/Fair-Line/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-mode="boot">
+<canvas id="screen"></canvas>
+
+<div id="racePin" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3 9.5 12 3l9 6.5Z"/></svg><b></b></div><div id="tagPin" class="tag"></div><div id="tagTarget" class="tag"></div><div id="tagLess" class="tag"></div><div id="tagMore" class="tag"></div>
+<div id="fade"></div>
+<div id="pull"><svg id="pullSvg"><defs><linearGradient id="bandG" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="var(--band)"/><stop offset=".55" stop-color="var(--band)" stop-opacity=".92"/><stop offset="1" stop-color="var(--slack)"/></linearGradient></defs><radialGradient id="glowG"><stop offset="0" stop-color="#fff3b0" stop-opacity=".95"/><stop offset=".35" stop-color="#ffd21f" stop-opacity=".7"/><stop offset="1" stop-color="#ffb400" stop-opacity="0"/></radialGradient><clipPath id="halfC"><rect id="halfR"/></clipPath><g id="dialG"><path id="pwBack"/><path id="pwRed"/><path id="pw"/><path id="pwHi"/><path id="pwMark"/><g id="eye"><circle r="100" fill="#fff"/><circle r="81" fill="#14181b"/><circle r="62" fill="#1f78e8"/><circle r="40" fill="#f2501f"/><g id="yolk"><circle r="18" fill="#ffd91f"/><path d="M-10 0H10M0-10V10"/><circle r="2.6" class="dot"/></g></g><circle id="glow" fill="url(#glowG)"/><circle id="ripple"/><path id="curl"/><path id="ghost4"/><path id="ghost3"/><path id="ghost2"/><path id="ghost1"/><path id="needleSh"/><path id="needle"/></g><path id="halfEdge"/><ellipse id="gripSh"/><path id="ringSh"/><path id="band" fill="url(#bandG)"/><path id="chev"/><path id="wave"/><path id="burst"/><path id="ring"/><image id="grip"/><text id="bendTxt" text-anchor="middle"></text></svg></div>
+<div id="ui">
+<div id="hud">
+  <div id="hole"><b id="h-num">1</b><div><span id="h-name"></span><small><span id="h-par"></span><i id="h-stroke"></i></small></div></div>
+  <div id="dist"><b id="h-pin"></b><small><span id="h-lie"></span><span id="h-elev"></span></small></div>
+  <div id="right">
+    <div id="wind" role="img" aria-label="Wind"><canvas id="windsock"></canvas><b id="h-wind"></b><i id="h-wx" hidden></i></div>
+    <button id="scoreBtn" class="ico" aria-label="Scorecard"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM5 8h14M10 8v13M5 14h14"/></svg></button>
+    <button id="menuBtn" class="ico" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+  </div>
+</div>
+<div id="players"></div><div id="versus" aria-hidden="true"></div>
+<div id="rangeBoard"></div><div id="rangeLive"></div><div id="rangePop"></div>
+<div id="zoneKey"><span><i></i>Perfect timing</span><span><i></i>Great</span><span><i></i>Good</span><span><i></i>Hook or slice</span></div>
+<div id="shotMap" aria-hidden="true"><canvas width="440" height="440"></canvas><b></b></div><div id="result"></div><div id="shot"></div><div id="toast" role="status"></div><div id="hint"></div>
+
+<div id="meter"><div id="powerWrap"><div id="powerTrack"><div id="powerFill"></div><div id="powerTarget"></div></div><small id="powerLabel">Power</small></div><div id="accWrap"><div id="accTrack"><i id="accZone"></i><div id="accNeedle"></div></div><small>Strike in the middle</small></div></div>
+
+<div id="deck">
+  <div class="left">
+    <div id="club"><button id="clubPrev" aria-label="Longer club">‹</button><button id="clubOpen"><b id="clubName"></b><small id="clubRange"></small></button><button id="clubNext" aria-label="Shorter club">›</button></div>
+    <button id="spinBtn"><i id="spinDot"><u></u></i>Spin</button>
+  </div>
+  <div class="mid" id="greenRead"><svg viewBox="-50 -50 100 100"><circle r="44"/><g id="slopeArrow"><path d="M0-30 12-6 4-9 4 26-4 26-4-9-12-6Z"/></g></svg><div><b id="readBreak"></b><small id="readRise"></small></div></div>
+  <div class="right">
+    <button id="cartBtn" class="soft" data-short="Cart"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 9h29M13 9v15M35 9l3 15M7 24h12l3 6h8l4-8h7c2 0 3 2 3 4v8H7Z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="37" r="5" fill="currentColor"/><circle cx="36" cy="37" r="5" fill="currentColor"/></svg><span>Drive cart</span></button><button id="planBtn" class="soft" data-short="Above"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 43C15 32 10 26 10 18a14 14 0 0 1 28 0c0 8-5 14-14 25Z" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round"/><circle cx="24" cy="18" r="5" fill="currentColor"/></svg><span>Plan from above</span></button>
+    <button id="readyBtn" class="go">Ready</button><button id="swingBtn" class="go">Swing</button>
+  </div>
+</div>
+<div id="aimPad"><button id="aimL" aria-label="Aim left">◀</button><button id="aimR" aria-label="Aim right">▶</button></div>
+
+<div id="bag" class="pop"></div>
+<div id="spin" class="pop"><header><b id="spinText">No spin</b><button id="spinReset" class="soft">Clear</button><button id="spinDone" class="x" aria-label="Close">×</button></header>
+  <div class="upright"><button id="spinT" aria-label="More topspin">▲</button><small>Topspin</small><div id="gaugeT" class="gauge"></div><small id="spinClub"></small><div id="gaugeB" class="gauge"></div><small>Backspin</small><button id="spinB" aria-label="More backspin">▼</button></div>
+  <div id="spinPad"><u id="spinKnob"></u></div>
+  <div class="across"><button id="spinL" aria-label="More spin to the left">◀</button><div id="gaugeL" class="gauge"></div><small>Sidespin</small><div id="gaugeR" class="gauge"></div><button id="spinR" aria-label="More spin to the right">▶</button></div></div>
+
+<div id="drive"><div id="speed"><b id="kmh">0</b><small>km/h</small></div><div id="raceHud"><b id="racePlace">1st</b><div><span id="raceGap"></span><i class="bar"><i id="raceHim"></i><i id="raceMe"></i></i></div><span id="raceTime"></span></div><div id="raceCount" role="status"></div><div id="raceEnd" role="status"></div><button id="cartReset" class="go">Push cart upright</button><button id="cartExit" class="go"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 43V6l20 8.500L16 23" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="exitTxt">Back to golf</span></button><button id="roundMap" aria-label="Open the map of the course"></button><div id="areaMap"></div>
+  <div class="pads l"><div id="stick"><div id="stickBase"><svg viewBox="0 0 120 120" aria-hidden="true"><path class="ar u" d="M60 11 69 22H51Z"/><path class="ar d" d="M60 109 51 98H69Z"/><path class="ar" d="M11 60 22 51V69Z"/><path class="ar" d="M109 60 98 69V51Z"/></svg><i id="stickKnob"></i></div><div id="helm"><svg id="helmTurn" viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="66" fill="none" stroke="#0b1c15" stroke-width="22"/><circle cx="80" cy="80" r="66" fill="none" stroke="#2a5a46" stroke-width="17"/><path d="M26 42A66 66 0 0 1 134 42" fill="none" stroke="#f6c744" stroke-width="17" stroke-dasharray="0 53 22 200"/><path d="M14 80H58M102 80H146M80 102V146" stroke="#0b1c15" stroke-width="20"/><path d="M18 80H58M102 80H142M80 102V142" stroke="#dfe6e1" stroke-width="11"/><circle cx="80" cy="80" r="25" fill="#17382b" stroke="#0b1c15" stroke-width="5"/><path d="M75 93V67l14 6-14 6" fill="none" stroke="#f6c744" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div><div class="pads r"><button id="dH"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42c0-15 6-22 18-24M21 43c0-11 4-16 12-18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="9 7"/><path d="M29 7 43 17 32 30Z" fill="currentColor"/></svg>Drift</button><button id="dB"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 5h16l11 11v16L32 43H16L5 32V16Z" fill="none" stroke="currentColor" stroke-width="4.600" stroke-linejoin="round"/><path d="M15 24h18" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>Brake</button><button id="dN"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M26 3c2 9 13 13 13 26a15 15 0 0 1-30 0c0-6 3-10 6-13 0 4 1 6 4 7 0-8 2-14 7-20Z" fill="currentColor"/><path d="M25 24c1 5 6 7 6 12a7 7 0 0 1-14 0c0-5 5-7 8-12Z" fill="#fff8"/></svg>Boost</button><button id="dG"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 25 24 10 39 25M9 41 24 26 39 41" fill="none" stroke="currentColor" stroke-width="6.500" stroke-linecap="round" stroke-linejoin="round"/></svg>Go</button></div></div>
+
+<section id="loading" class="screen on"><div><h1>Fair Line</h1><div class="bar"><i id="loadBar"></i></div><p id="loadText">Growing the trees</p></div></section>
+<section id="menu" class="screen">
+  <h1 class="logo"><img src="assets/img/logo.webp" width="960" height="320" alt="Fair Line"></h1>
+  <div id="plate"><button id="m-face" type="button" aria-label="Choose your golfer"></button><div class="id"><input id="m-name" type="text" maxlength="14" placeholder="Your name" autocomplete="off" spellcheck="false" aria-label="Your name"><div class="place"><b id="menuRank" class="purse"></b><span id="m-rank"></span></div></div><b id="menuMoney" class="purse"></b></div>
+  <nav id="playBox"><button id="b-resume"></button><button id="b-play"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 8.500c0-2.500 2.600-4 4.800-2.700l22 15.200c2 1.300 2 4.700 0 6l-22 15.200C16.600 43.500 14 42 14 39.500Z" fill="currentColor"/></svg><b>Play</b></button><button id="b-friends"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="7.500" fill="currentColor"/><path d="M3 40c0-9 6-14 14-14s14 5 14 14Z" fill="currentColor"/><circle cx="33" cy="18" r="6" fill="currentColor" opacity=".7"/><path d="M34 40c0-6-1.500-10.500-4.500-13.500C39 25.500 45 31 45 40Z" fill="currentColor" opacity=".7"/></svg><b>Play with friends</b></button></nav>
+  <button id="b-daily"></button>
+  <nav id="dock"><button id="b-tour"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 7h20v6c0 10-4 17-10 17S14 23 14 13Z" fill="#ffcf3a"/><path d="M14 11H7c0 8 3 12 9 13M34 11h7c0 8-3 12-9 13" fill="none" stroke="#ffcf3a" stroke-width="3.600"/><path d="M21 29h6l1.500 7h-9Z" fill="#e0a21c"/><path d="M14 36h20v5H14Z" fill="#8a5a2c"/><path d="M19 10c0 7 1 12 3 15" fill="none" stroke="#fff6c4" stroke-width="2.600" stroke-linecap="round"/></svg><b>Tournaments</b></button><button id="b-clubs"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 15h16l-2.500 27h-11Z" fill="#2f74e0"/><path d="M15 13h18v5H15Z" fill="#1d4fa3"/><path d="M19 13 14 4h6M25 13l1-9h6M30 13l7-7" fill="none" stroke="#e6ece9" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.500 25h9v10h-8Z" fill="#8cb8ff"/></svg><b>Pro shop</b></button><button id="b-range"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="36" rx="19" ry="7" fill="#f6f1e1"/><ellipse cx="24" cy="36" rx="12.500" ry="4.600" fill="#e4452f"/><ellipse cx="24" cy="36" rx="5.500" ry="2" fill="#f6f1e1"/><path d="M24 36V7" stroke="#f6f1e1" stroke-width="2.600" stroke-linecap="round"/><path d="M25 7 40 12.500 25 18Z" fill="#e4452f"/></svg><b>Driving range</b></button><button id="b-settings"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill-rule="evenodd" d="M21 5h6l1 5.200 3.600 1.500L36 8.800l4.200 4.200-2.900 4.400 1.500 3.600L44 22v6l-5.200 1-1.500 3.600 2.900 4.400-4.200 4.200-4.400-2.900-3.600 1.500L27 45h-6l-1-5.200-3.600-1.500-4.400 2.900L7.800 37l2.900-4.400L9.200 29 4 28v-6l5.200-1 1.500-3.600L7.800 13 12 8.800l4.400 2.900L20 10.200ZM24 17.500a7.500 7.500 0 1 0 0 15 7.500 7.500 0 0 0 0-15Z" fill="#cdd6d2"/></svg><b>Settings</b></button><button id="b-exit" hidden><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M28 8H10v32h18M20 24h21M34 16l8 8-8 8" fill="none" stroke="#cdd6d2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Quit</b></button></nav>
+</section>
+<section id="courseSelect" class="screen veil"><div class="card wide"><header><h2>Choose a course</h2><button class="x" data-close>×</button></header><div id="areaTabs" role="tablist"></div><div id="courseList" class="scroll"></div></div></section>
+<section id="pause" class="screen veil"><div class="card"><header><h2>Paused</h2></header><nav><button id="p-resume" class="go">Resume</button><button id="p-cart">Drive the cart</button><button id="p-settings">Settings</button><button id="p-quit">Quit to menu</button></nav></div></section>
+<section id="scorecard" class="screen veil"><div class="card wide"><header><h2>Scorecard</h2><button class="x" data-close>×</button></header><div class="scroll"><div id="cardPaper"></div></div><div id="cardBoard"></div><h3>Shots this hole</h3><ol id="shotList"></ol></div></section>
+<section id="holeDone" class="screen"><div id="cardStage"><div id="golfCard"></div></div><button id="b-next" class="go">Next hole</button></section>
+<section id="roundDone" class="screen veil"><div class="card wide"><header><h2 id="rd-title">Round complete</h2></header><p id="rd-score"></p><div id="rd-board"></div><div class="scroll"><table id="rd-card"></table></div><nav class="row"><button id="b-again" class="go">Play again</button><button id="b-tomenu">Menu</button></nav></div></section>
+<section id="tour" class="screen veil"><div class="card wide"><header><h2>Tournaments</h2><b id="tourMoney" class="purse"></b></header><div id="tourBody"></div></div><button class="backBtn" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5 7.500 12l7 7" fill="none" stroke="currentColor" stroke-width="3.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Back</button></section>
+<section id="daily" class="screen veil"><div class="card wide"><header><h2>Daily hole</h2><button class="x" data-close>×</button></header><div id="dailyBody"></div></div></section>
+<section id="shop" class="screen"><header><h2>Pro shop</h2><div id="shopSide" role="tablist"><button role="tab" data-side="0">Clubs</button><button role="tab" data-side="1">Your cart</button></div><b id="shopMoney" class="purse"></b></header><div id="shopTabs" class="tabs" role="tablist"></div><div id="shopBody"></div><button id="shopBack" class="backBtn" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5 7.500 12l7 7" fill="none" stroke="currentColor" stroke-width="3.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Back</button></section>
+<section id="range" class="screen veil"><div class="card"><header><h2>Driving range</h2><button class="x" data-close>×</button></header><div class="scroll" id="rangeBody"></div><nav class="row"><button id="rangeGo" class="go">Start hitting</button></nav></div></section>
+<section id="help" class="screen veil"><div class="card guide"><header><h2>How to play</h2><button class="x" data-close>×</button></header><div id="helpBody"></div></div></section>
+<section id="settings" class="screen veil"><div class="card wide"><header><h2 id="setTitle">Settings</h2><button class="x" data-close>×</button></header><div id="setTabs" class="tabs" role="tablist"></div><div class="scroll" id="setBody"></div></div></section>
+<section id="friends" class="screen veil"><div class="card"><header><h2>Play with friends</h2><button class="x" data-close>×</button></header><div id="friendsBody"></div></div></section>
+<button id="fullBtn" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg></button>
+<button id="helpBtn" aria-label="How to play">?</button>
+<div id="corners"><i></i><i></i><i></i><i></i></div>
+</div>
+<script src="assets/game.js"></script>
+</body>
+</html>

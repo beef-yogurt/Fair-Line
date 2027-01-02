@@ -1,0 +1,24 @@
+Free for commercial use, no attribution needed: https://soundza.com/license
+If this project is shared publicly, a link to soundza.com is appreciated, e.g. "Sound effects: soundza.com".
+
+- soundza-golf-ball-strike.wav — "Golf Ball Strike" — https://soundza.com/sound/golf-ball-strike (driver-1)
+- soundza-golf-club-hit-series.wav — "Golf Club Hit Series" — https://soundza.com/sound/golf-club-hit-series (iron-1 to iron-4, driver-2, driver-3)
+- soundza-golf-ball-into-hole.wav — "Golf Ball Into Hole" — https://soundza.com/sound/golf-ball-into-hole (cup)
+- soundza-stone-splash.wav — "Stone Splash" — https://soundza.com/sound/stone-splash (splash)
+- soundza-heavy-thud-impact.wav — "Heavy Thud Impact" — https://soundza.com/sound/heavy-thud-impact (thud)
+- soundza-small-branches-snapping.wav — "Small Branches Snapping" — https://soundza.com/sound/small-branches-snapping (leaves)
+- soundza-morning-park-birds.wav — "Morning Park Birds" — https://soundza.com/sound/morning-park-birds (birds)
+- soundza-steady-rain-ambience.wav — "Steady Rain Ambience" — https://soundza.com/sound/steady-rain-ambience (rain)
+- soundza-long-thunder-rumble.wav — "Long Thunder Rumble" — https://soundza.com/sound/long-thunder-rumble (thunder)
+- soundza-strong-desert-wind.wav — "Strong Desert Wind" — https://soundza.com/sound/strong-desert-wind (gale)
+- soundza-waterfall-ambience-2.wav — "Waterfall Ambience 2" — https://soundza.com/sound/waterfall-ambience-2 (falls)
+- strain-rubber.mp3 — cut from "Rubber Stretch Rip" — https://soundza.com/sound/rubber-stretch-rip-1
+- engine.mp3 — cut from "Scooter Engine Revs Backfire Cold Idle" — https://soundza.com/sound/scooter-engine-revs-backfire-cold-idle
+- pop.mp3 — cut from "Engine Backfire" — https://soundza.com/sound/engine-backfire
+- skid.mp3 — cut from "Car Peel-Off Tire Skid" — https://soundza.com/sound/car-peel-off-tire-skid
+- hit-crash1.mp3, hit-crash2.mp3 — cut from "Wooden Crate Breaking" and "Wooden Crate Breaking 2" — https://soundza.com/sound/wooden-crate-breaking and https://soundza.com/sound/wooden-crate-breaking-2
+- hit-plank.mp3 — cut from "Wood Plank Drop" — https://soundza.com/sound/wood-plank-drop
+- hit-clang.mp3 — cut from "Metal Clang Hit" — https://soundza.com/sound/metal-clang-hit
+- hit-bin.mp3 — cut from "Trash Can Falling" — https://soundza.com/sound/trash-can-falling
+- hit-can.mp3 — cut from "Bright Metal Trash Can Footstep" — https://soundza.com/sound/bright-metal-trash-can-footstep
+- flame.mp3 — cut and softened from "Fire Flare Whoosh" — https://soundza.com/sound/fire-flare-whoosh
