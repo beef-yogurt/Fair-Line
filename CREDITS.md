@@ -4,7 +4,7 @@
 - Font: Sofia Sans Condensed by Lettersoup (SIL Open Font License). Handwriting on the scorecard: Caveat by Impallari Type (SIL Open Font License).
 - Online play: PeerJS (MIT licence).
 - Course design, cart handling and the rest of the art are original to Fair Line. Turf, sand, water, sky and most small sounds are generated in code.
-- Recorded sound effects (club hits, stretching rubber, the cart's gas engine, backfires, tires, ball in the cup, splash, tree crash, branches, birds, rain, thunder, wind, waterfall): [soundza.com](https://soundza.com), free to use. Details in `assets/audio/SOUNDZA-LICENSE.txt`.
+- Recorded sound effects (club hits, stretching rubber, the cart's gas engine, backfires, flames, tires, ball in the cup, splash, tree crash, breaking and falling wood, metal posts, trash cans, branches, birds, rain, thunder, wind, waterfall): [soundza.com](https://soundza.com), free to use. Details in `assets/audio/SOUNDZA-LICENSE.txt`.
 - Menu theme: written for Fair Line, played by the FluidR3 GM instruments by Frank Wen (MIT licence).
 
 ## Adding recorded sounds

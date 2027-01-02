@@ -23,7 +23,7 @@ The apps work offline and update the game by themselves. On an iPhone or iPad, p
 
 Pull past the ring for extra distance, but the needle rushes and shakes. Tap the little ball to add topspin, backspin or sidespin. The line knows nothing about the wind: watch the windsock, and count in rings how far to aim against it.
 
-On the green, pull back and a thin line rolls out over the grass, bending with every slope. Turn it left or right until it runs into the hole and glows blue, and let go when the needle is in the middle of the half moon. Pull too hard and the end turns red: the ball runs past, or spins round the edge and stays out.
+On the green, pull back and a thin line rolls out over the grass, bending with every slope. Turn it left or right until it runs into the hole and glows blue, and let go when the needle is in the yellow. Pull too hard and the end turns red: the ball runs past, or spins round the edge and stays out.
 
 Prefer three taps? That's in the settings.
 
@@ -80,9 +80,9 @@ After every hole a pencil writes your score on a paper scorecard. With friends, 
 
 ## Take the cart
 
-Drive anywhere between shots. The ball stays where it is, and the cart stays where you park it. Every course has one cart path that loops all the way around it. After a hole the game takes you to the next tee, or you can choose in the settings to drive there yourself.
+Drive anywhere between shots. Leave the cart alone and it waits behind you at every ball. Drive it and it stays where you got out. Every course has one cart path that loops all the way around it. After a hole the game takes you to the next tee, or you can choose in the settings to drive there yourself.
 
-Every course has a landscape of its own, from valleys and long ridges to dunes, terraces and mesas, and you can drive all over it. Take a crest with the boost and you fly. Hit a tree and you bounce or spin. Drive into a pond and the cart floats, fills up and gets stuck, and you start again from the shore. Groves, boulders, wildflowers and old stone walls fill the land between the holes.
+Every course has a landscape of its own, from valleys and long ridges to dunes, terraces and mesas, and you can drive all over it. Take a crest with the boost and you fly. Hit a tree and you bounce or spin. Drive into a pond and the cart floats, fills up and gets stuck, and you start again from the shore. Groves, boulders, wildflowers and old stone walls fill the land between the holes. Benches, signs, fences, trash cans and pumpkins don't stand still: drive into them and they fly.
 
 ## A landmark on every course
 
@@ -126,7 +126,7 @@ Three floors of open bays curve around a big netted field. You stand on the seco
 
 Press **Play with friends** and share your five-letter code. Up to six people take turns, each with their own ball color and a cart with a bag to match. Nobody needs an account. Browser, computer and phone players can all join the same game.
 
-Works with mouse and keyboard, a controller, or touch. Every key can be changed.
+Works with mouse and keyboard, a controller, or touch. On a phone one thumb drives the cart, or pick a steering wheel in the settings. Every key can be changed.
 
 ## If your device warns you
 
